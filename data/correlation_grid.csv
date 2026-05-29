@@ -1,0 +1,61 @@
+cluster,cluster_label,n_anomalies,pi_prior_cause_active,q_obs_given_cause,posterior_cause_active
+A_custody,A. Custody / supervision,3,0.01,0.30,0.964630
+A_custody,A. Custody / supervision,3,0.01,0.50,0.992142
+A_custody,A. Custody / supervision,3,0.01,0.70,0.997122
+A_custody,A. Custody / supervision,3,0.01,0.90,0.998644
+A_custody,A. Custody / supervision,3,0.10,0.30,0.996678
+A_custody,A. Custody / supervision,3,0.10,0.50,0.999281
+A_custody,A. Custody / supervision,3,0.10,0.70,0.999738
+A_custody,A. Custody / supervision,3,0.10,0.90,0.999877
+A_custody,A. Custody / supervision,3,0.50,0.30,0.999630
+A_custody,A. Custody / supervision,3,0.50,0.50,0.999920
+A_custody,A. Custody / supervision,3,0.50,0.70,0.999971
+A_custody,A. Custody / supervision,3,0.50,0.90,0.999986
+B_surveillance,B. Physical surveillance integrity,2,0.01,0.30,0.947867
+B_surveillance,B. Physical surveillance integrity,2,0.01,0.50,0.980584
+B_surveillance,B. Physical surveillance integrity,2,0.01,0.70,0.989999
+B_surveillance,B. Physical surveillance integrity,2,0.01,0.90,0.993926
+B_surveillance,B. Physical surveillance integrity,2,0.10,0.30,0.995025
+B_surveillance,B. Physical surveillance integrity,2,0.10,0.50,0.998203
+B_surveillance,B. Physical surveillance integrity,2,0.10,0.70,0.999082
+B_surveillance,B. Physical surveillance integrity,2,0.10,0.90,0.999445
+B_surveillance,B. Physical surveillance integrity,2,0.50,0.30,0.999445
+B_surveillance,B. Physical surveillance integrity,2,0.50,0.50,0.999800
+B_surveillance,B. Physical surveillance integrity,2,0.50,0.70,0.999898
+B_surveillance,B. Physical surveillance integrity,2,0.50,0.90,0.999938
+C_financial_planning,C. Financial / pre-event planning,3,0.01,0.30,0.996347
+C_financial_planning,C. Financial / pre-event planning,3,0.01,0.50,0.999209
+C_financial_planning,C. Financial / pre-event planning,3,0.01,0.70,0.999711
+C_financial_planning,C. Financial / pre-event planning,3,0.01,0.90,0.999864
+C_financial_planning,C. Financial / pre-event planning,3,0.10,0.30,0.999667
+C_financial_planning,C. Financial / pre-event planning,3,0.10,0.50,0.999928
+C_financial_planning,C. Financial / pre-event planning,3,0.10,0.70,0.999974
+C_financial_planning,C. Financial / pre-event planning,3,0.10,0.90,0.999988
+C_financial_planning,C. Financial / pre-event planning,3,0.50,0.30,0.999963
+C_financial_planning,C. Financial / pre-event planning,3,0.50,0.50,0.999992
+C_financial_planning,C. Financial / pre-event planning,3,0.50,0.70,0.999997
+C_financial_planning,C. Financial / pre-event planning,3,0.50,0.90,0.999999
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.01,0.30,0.999963
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.01,0.50,0.999992
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.01,0.70,0.999997
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.01,0.90,0.999999
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.10,0.30,0.999997
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.10,0.50,0.999999
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.10,0.70,1.000000
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.10,0.90,1.000000
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.50,0.30,1.000000
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.50,0.50,1.000000
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.50,0.70,1.000000
+D_pre_knowledge,D. Pre-knowledge / insider artifacts,3,0.50,0.90,1.000000
+E_postmortem,E. Post-mortem / forensic,3,0.01,0.30,0.999853
+E_postmortem,E. Post-mortem / forensic,3,0.01,0.50,0.999968
+E_postmortem,E. Post-mortem / forensic,3,0.01,0.70,0.999988
+E_postmortem,E. Post-mortem / forensic,3,0.01,0.90,0.999995
+E_postmortem,E. Post-mortem / forensic,3,0.10,0.30,0.999987
+E_postmortem,E. Post-mortem / forensic,3,0.10,0.50,0.999997
+E_postmortem,E. Post-mortem / forensic,3,0.10,0.70,0.999999
+E_postmortem,E. Post-mortem / forensic,3,0.10,0.90,1.000000
+E_postmortem,E. Post-mortem / forensic,3,0.50,0.30,0.999999
+E_postmortem,E. Post-mortem / forensic,3,0.50,0.50,1.000000
+E_postmortem,E. Post-mortem / forensic,3,0.50,0.70,1.000000
+E_postmortem,E. Post-mortem / forensic,3,0.50,0.90,1.000000

@@ -1,0 +1,29 @@
+result,value
+Tier 1 cards (used in headline),15
+Tier 1-3 cards (sensitivity),19
+"Cumulative LR, Tier 1, strict",8.1000e+05
+"Cumulative LR, Tier 1, permissive",5.9049e+14
+"Cumulative LR, Tier 1-3, strict",8.1000e+05
+"Cumulative LR, Tier 1-3, permissive",1.7715e+16
+Posterior P(H1 | E)  prior=official_friendly  regime=strict  tier=tier1,6.9958e-06  (1 in 1.43e+05)
+Posterior P(H1 | E)  prior=official_friendly  regime=permissive  tier=tier1,9.5965e-15  (1 in 1.04e+14)
+Posterior P(H1 | E)  prior=official_friendly  regime=strict  tier=tier1-3,6.9958e-06  (1 in 1.43e+05)
+Posterior P(H1 | E)  prior=official_friendly  regime=permissive  tier=tier1-3,3.1988e-16  (1 in 3.13e+15)
+Posterior P(H1 | E)  prior=neutral  regime=strict  tier=tier1,1.2346e-06  (1 in 8.10e+05)
+Posterior P(H1 | E)  prior=neutral  regime=permissive  tier=tier1,1.6935e-15  (1 in 5.90e+14)
+Posterior P(H1 | E)  prior=neutral  regime=strict  tier=tier1-3,1.2346e-06  (1 in 8.10e+05)
+Posterior P(H1 | E)  prior=neutral  regime=permissive  tier=tier1-3,5.6450e-17  (1 in 1.77e+16)
+Posterior P(H1 | E)  prior=skeptic  regime=strict  tier=tier1,2.1786e-07  (1 in 4.59e+06)
+Posterior P(H1 | E)  prior=skeptic  regime=permissive  tier=tier1,2.9885e-16  (1 in 3.35e+15)
+Posterior P(H1 | E)  prior=skeptic  regime=strict  tier=tier1-3,2.1786e-07  (1 in 4.59e+06)
+Posterior P(H1 | E)  prior=skeptic  regime=permissive  tier=tier1-3,9.9618e-18  (1 in 1.00e+17)
+Independence reductio joint probability,2.0000e-31  (1 in 5.00e+30)
+Independence reductio: anomalies counted,14
+"Clustered joint P(observations)  pi=0.01, q=0.5",6.2789e-15  (ratio over independence: 3.1394e+16x)
+"Clustered joint P(observations)  pi=0.10, q=0.5",6.1194e-10  (ratio over independence: 3.0597e+21x)
+"Clustered joint P(observations)  pi=0.50, q=0.5",1.9079e-06  (ratio over independence: 9.5395e+24x)
+P(common cause active | obs) cluster=A. Custody / supervision  pi=0.01,0.992142
+P(common cause active | obs) cluster=B. Physical surveillance integrity  pi=0.01,0.980584
+P(common cause active | obs) cluster=C. Financial / pre-event planning  pi=0.01,0.999209
+P(common cause active | obs) cluster=D. Pre-knowledge / insider artifacts  pi=0.01,0.999992
+P(common cause active | obs) cluster=E. Post-mortem / forensic  pi=0.01,0.999968

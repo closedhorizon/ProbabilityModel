@@ -1,0 +1,7 @@
+removed_card_id,removed_card_title,removed_card_strict_lr,remaining_n_cards,remaining_cumulative_lr,posterior_h1_neutral_prior,posterior_h2_neutral_prior,one_in_n_h1
+none (baseline),,1.0000,15,8.100000e+05,1.234566e-06,0.9999987654,8.1000e+05
+04,The 1953 Trust: $577M Moved Two Days Before Death,3.0000,14,2.700000e+05,3.703690e-06,0.9999962963,2.7000e+05
+07,Guards Falsified Check-In Logs,10.0000,14,8.100000e+04,1.234553e-05,0.9999876545,8.1001e+04
+10,"Cell Notes Indicate Escape Plan, Not Suicide",30.0000,14,2.700000e+04,3.703567e-05,0.9999629643,2.7001e+04
+14,"Autopsy Shows a Prostate, but Epstein Said He Didn't Have One",30.0000,14,2.700000e+04,3.703567e-05,0.9999629643,2.7001e+04
+17,FBI Agent Removed Hard Drive From MCC Video System,30.0000,14,2.700000e+04,3.703567e-05,0.9999629643,2.7001e+04
